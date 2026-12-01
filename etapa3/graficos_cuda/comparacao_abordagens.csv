@@ -1,0 +1,2 @@
+abordagem,config,tempo_s,seq_s,speedup
+CUDA (melhor config.),Pixel 16x8,0.1797,6.2467,34.7658

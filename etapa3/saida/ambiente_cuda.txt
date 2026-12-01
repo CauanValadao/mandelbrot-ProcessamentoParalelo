@@ -1,0 +1,9 @@
+SO: Windows-11-10.0.26300-SP0
+CPU: AMD64 Family 25 Model 33 Stepping 2, AuthenticAMD
+Nucleos logicos (CPU): 16
+Python: 3.12.8
+nvidia-smi (nome, driver, memoria, compute cap): NVIDIA GeForce RTX 4060 Ti, 621.14, 16380 MiB, 8.9
+nvcc: Build cuda_13.5.r13.5/compiler.39125733_0
+gcc: gcc (MinGW.org GCC-6.3.0-1) 6.3.0
+Flags: -O3 -arch=native (ou CUDA_ARCH) -Xcompiler -ffp-contract=off (double, sem FMA)
+RUN_COUNT_GPU=30 RUN_COUNT_GPU_BIG=10 RUN_COUNT_G=5 BASELINES={'A_padrao_4096': (10, 3), 'B_cavalos_4096': (10, 3), 'C_padrao_8192': (3, 1), 'C_padrao_16384': (2, 1)}
